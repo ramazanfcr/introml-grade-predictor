@@ -4,7 +4,7 @@ import streamlit as st
 
 from features import add_features
 
-st.set_page_config(page_title="Final Grade Predictor", page_icon="🎓")
+st.set_page_config(page_title="Final Grade Predictor")
 
 
 @st.cache_resource
@@ -15,7 +15,7 @@ def load_model():
 
 model = load_model()
 
-st.title("🎓 Final Portuguese Grade Predictor")
+st.title("Final Portuguese Grade Predictor")
 st.write(
     "Enter a student's first- and second-period grades and some background "
     "details. The app predicts the student's **final Portuguese grade (G3)** "
