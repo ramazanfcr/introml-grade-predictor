@@ -4,7 +4,7 @@ import streamlit as st
 
 from features import add_features
 
-st.set_page_config(page_title="Final Grade Predictor", page_icon="🎓")
+st.set_page_config(page_title="Final Grade Predictor", page_icon="GP")
 
 
 @st.cache_resource
